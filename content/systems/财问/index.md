@@ -34,7 +34,7 @@ date: 2026-10-30
 - **分层架构**：采用 FastAPI 后端与 Next.js 16 前端的分层架构
 - **调度与扩展**：以 ChatOrchestrator 统一调度，两级插件体系扩展能力
 - **实时交互**：经自研 WebSocket 流式协议实现实时交互
-- **数据底座**：SQLite数据库，支持 LlamaIndex（默认，向量+BM25 混合检索）、PageIndex、GraphRAG、LightRAG、Obsidian 直连等多种管道
+- **数据底座**：SQLite数据库，支持 LlamaIndex（默认，SimpleVectorStore向量库+BM25 混合检索）、PageIndex、GraphRAG、LightRAG、Obsidian 直连等多种管道
 - **模型接入**：无缝接入 DeepSeek, Qwen, Kimi和ChartGPT等 30+ 大模型
 - **本地部署**：提供大模型本地化部署接口
 - **权限管理**：支持多用户权限管理
