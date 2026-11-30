@@ -32,7 +32,7 @@ date: 2026-10-30
 
 - **基础平台**：基于电商 RAG 混合检索架构（语义向量 + 关键词全文检索 + Rerank 候选精排）
 - **分层架构**：采用 Next.js (App Router) 前端交互商城与 Medusa 2.x (TypeScript) 现代化电商引擎的分层架构
-- **数据底座**：基于 PostgreSQL 16 统一承载电商业务交易数据与专属向量知识库（laicai_knowledge）
+- **数据底座**：基于 PostgreSQL 16 统一承载电商业务交易数据，pgvector实现专属向量知识库的检索
 - **实时交互**：经 Server-Sent Events (SSE) 流式传输协议实现打字机式低延迟实时交互
 - **模型接入**：基于 OpenAI 标准协议，无缝接入 DeepSeek、Qwen（通义千问）、Kimi、GPT 等主流商用及开源大模型
 - **协同调度**：在智能回复中集成商品卡片上下文渲染与可下单状态二次校验
